@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7655e8">
+  <title>Lingoza — Aprende idiomas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="logo">L</div>
+      <div>
+        <h1>lingoza<span>.</span></h1>
+        <p>Aprende. Practica. Descubre.</p>
+      </div>
+    </div>
+
+    <div class="xp-box">⭐ <span id="xp">0</span> XP</div>
+  </header>
+
+  <nav class="navigation">
+    <button class="nav-button" data-page="japones">あ<span>Japonés</span></button>
+    <button class="nav-button active" data-page="inicio">⌂<span>Inicio</span></button>
+    <button class="nav-button" data-page="vocabulario">▤<span>Vocabulario</span></button>
+    <button class="nav-button" data-page="flashcards">▣<span>Flashcards</span></button>
+    <button class="nav-button" data-page="progreso">♧<span>Progreso</span></button>
+  </nav>
+
+  <main>
+
+    <section id="inicio" class="page active">
+      <div class="welcome">
+        <h2>¡Hola, aprendiz! 👋</h2>
+        <p>Hoy es un buen día para descubrir un idioma.</p>
+      </div>
+
+      <div class="language-box">
+        <h3>IDIOMA DE APRENDIZAJE</h3>
+        <select id="language">
+          <option value="japones">🇯🇵 Japonés</option>
+          <option value="portugues">🇧🇷 Portugués</option>
+          <option value="italiano">🇮🇹 Italiano</option>
+        </select>
+      </div>
+
+      <div class="daily-card">
+        <p class="eyebrow">TU AVENTURA DE HOY</p>
+        <h2 id="daily-language">🇯🇵 Japonés</h2>
+        <p>Aprende palabras que puedes utilizar en tu vida cotidiana.</p>
+
+        <div class="daily-stats">
+          <span>⭐ 40 XP</span>
+          <span>📚 <span id="learned">0</span> aprendidas</span>
+        </div>
+      </div>
+
+      <section class="categories">
+        <h2>Explora categorías</h2>
+        <p>Elige qué quieres aprender hoy.</p>
+
+        <div class="category-grid">
+          <button class="category-card">👋<span>Saludos</span></button>
+          <button class="category-card">🍎<span>Comida</span></button>
+          <button class="category-card">🏠<span>Vida diaria</span></button>
+          <button class="category-card">🌎<span>Viajes</span></button>
+          <button class="category-card">💬<span>Conversación</span></button>
+          <button class="category-card">📖<span>Gramática</span></button>
+        </div>
+      </section>
+    </section>
+
+    <section id="vocabulario" class="page">
+      <h2>Mi vocabulario 📚</h2>
+      <p>Descubre nuevas palabras en tu idioma.</p>
+      <div id="vocabulary-list"></div>
+    </section>
+
+    <section id="flashcards" class="page">
+      <h2>Flashcards 🧠</h2>
+      <p>Practica y pon a prueba tu memoria.</p>
+      <div id="flashcard-area"></div>
+    </section>
+
+    <section id="progreso" class="page">
+      <h2>Mi progreso 🏆</h2>
+      <p>¡Cada palabra aprendida cuenta!</p>
+
+      <div class="progress-card">
+        <h3>⭐ Experiencia</h3>
+        <p><span id="progress-xp">0</span> XP acumulados</p>
+      </div>
+
+      <div class="progress-card">
+        <h3>📚 Palabras aprendidas</h3>
+        <p><span id="progress-learned">0</span> palabras</p>
+      </div>
+    </section>
+
+<section id="japones" class="page">
+  <h2>🇯🇵 Academia de japonés</h2>
+  <p>Aprende a leer y escribir japonés desde cero.</p>
+
+  <div class="category-grid">
+
+    <button class="category-card" onclick="openJapanese('hiragana')">
+      あ
+      <span>Hiragana</span>
+    </button>
+
+    <button class="category-card" onclick="openJapanese('katakana')">
+      ア
+      <span>Katakana</span>
+    </button>
+
+    <button class="category-card" onclick="openJapanese('kanji')">
+      日
+      <span>Kanjis N5</span>
+    </button>
+
+  </div>
+
+  <div id="japanese-content" class="progress-card">
+    <h3>Tu aprendizaje comienza aquí</h3>
+    <p>Selecciona una de las tres secciones para estudiar.</p>
+  </div>
+</section>
+    
+<section id="hiragana-page" class="page">
+<button class="back-button" onclick="openJapaneseHome()">
+    ← Volver a japonés
+  </button>
+
+  <h2>あ Hiragana</h2>
+  <p>Aprende los caracteres japoneses por filas.</p>
+
+  <div id="hiragana-lessons"></div>
+</section>
+
+<section id="hiragana-lesson-page" class="page">
+  <button class="back-button" onclick="openHiraganaHome()">
+    ← Volver a Hiragana
+  </button>
+
+  <h2 id="hiragana-lesson-title">Lección 1: Vocales</h2>
+
+  <p>Aprende los caracteres, reconoce sus lecturas y practica.</p>
+
+  <div id="hiragana-lesson-content"></div>
+  <div id="hiragana-practice"></div>
+</section>
+
+
+  </main>
+
+  <footer>
+    <p>lingoza. · Aprende a tu propio ritmo 🌎</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
